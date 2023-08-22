@@ -261,6 +261,7 @@ Confirmation:
 
 
 **6. UserOrderDetails():**
+
 Use Case: Viewing Order Details
 
 User Story: As a user, I want to view the detailed information of a specific order on the MediMart E-Shop platform,
@@ -364,6 +365,7 @@ Confirmation:
 
  
 **13. ManageProduct():** 
+
 Use Case : managing all orders.
  
 User Story: As an admin, I want to manage all orders, so that I can track my product selling  and take any action regarding orders.
