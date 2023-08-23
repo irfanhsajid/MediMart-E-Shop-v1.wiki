@@ -18,12 +18,17 @@ Location: (Google Meet)
 ## Deciding Essentials
 <<================>>
 *	We decided on the technologies for developing our project:
+
   **Frontend:** HTML, CSS, JavaScript
+
   **Backend:** PHP
+
   **Framework:** Bootstrap
+
   **Database:** MySQL.
 
-*	Proposed a flowchart about the project on paper-pen.
+
+*      Proposed a flowchart about the project on paper-pen.
 
 
 ## General Discussion 
