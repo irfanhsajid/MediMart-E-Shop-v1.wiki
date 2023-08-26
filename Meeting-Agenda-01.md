@@ -1,6 +1,6 @@
 ## Meeting Agenda -01
 
-Date: 16-October-2023 at 10:30 pm
+Date: 16-August-2023 at 10:30 pm
 
 Location: (Google Meet)
 
@@ -13,23 +13,6 @@ Location: (Google Meet)
 *	Trello.
 
 *	Discussing the future use of Git, Github wikis, Trello, Slack, Overleaf
-
-
-## Deciding Essentials
-<<================>>
-*	We decided on the technologies for developing our project:
-
-  **Frontend:** HTML, CSS, JavaScript
-
-  **Backend:** PHP
-
-  **Framework:** Bootstrap
-
-  **Database:** MySQL.
-
-
-*      Proposed a flowchart about the project on paper-pen.
-
 
 ## General Discussion 
 <<================>>
