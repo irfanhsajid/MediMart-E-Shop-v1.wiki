@@ -1,18 +1,9 @@
 ## Deciding Essentials
-<<================>>
-*     We Have decided on the technologies for developing our project:
 
-  **Frontend:** HTML, CSS, JavaScript
+ 
+* For UML Class Diagram and Database design,  we will have our In person meeting on 12th September, 2023 at NSU Study Hall 
 
-  **Backend:** PHP
+* Recap UML, SQL concepts and practice join operations and handling complex table scenarios before 12th September. 
 
-  **Framework:** Bootstrap
+* Start Designing the Wireframe (web pages layout)
 
-  **Database:** MySQL.
-
-### Coding Standards : 
-Google C++ Coding Standard
-### Documentation Tool : 
-Mintlify Doc Writer 
-
-*     Proposed a flowchart about the project on paper-pen.
