@@ -1,9 +1,18 @@
 ## Deciding Essentials
 
- 
-* For UML Class Diagram and Database design,  we will have our In person meeting on 12th September, 2023 at NSU Study Hall 
+*     We Have decided on the technologies for developing our project:
 
-* Recap UML, SQL concepts and practice join operations and handling complex table scenarios before 12th September. 
+  **Frontend:** HTML, CSS, JavaScript
 
-* Start Designing the Wireframe (web pages layout)
+  **Backend:** PHP
 
+  **Framework:** Bootstrap
+
+  **Database:** MySQL.
+
+### Coding Standards : 
+Google C++ Coding Standard
+### Documentation Tool : 
+Mintlify Doc Writer (vscode Extension)
+
+*     Proposed a flowchart about the project on paper-pen.

@@ -1,5 +1,3 @@
-## Meeting Agenda - 02
-
 Date: 06-September-2023 at 10:30 pm
 
 Location: Meeting Room (Discord)

@@ -1,10 +1,6 @@
-## Meeting Agenda -01
-
 Date: 16-August-2023 at 10:30 pm
 
 Location: (Google Meet)
-
-
 
 ## Discussion About Tools 
 <<===================>>
