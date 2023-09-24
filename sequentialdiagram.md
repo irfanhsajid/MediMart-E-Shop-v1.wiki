@@ -1,4 +1,4 @@
 ### Diagram By Irfanul Haque Sajid 
-![irfanul haque sajid's part](images/seq.drawio.png)
+![Irfanul Haque Sajid's Part](images/sajid-seq.png)
 ### Diagram By Shadman Ahmad Abeer
-![irfanul haque sajid's part](images/abeer_sqD.jpg)
+![Shadman Ahmed Abeers part](images/abeer_sqD.jpg)
