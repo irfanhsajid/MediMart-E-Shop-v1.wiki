@@ -407,3 +407,6 @@
 ![Mushfiq Parvez's part](images/seq%20parvez.png)
 ## Diagram By Mila Afrin
 ![Mila Afrin's part](images/Mila.jpg)
+
+# Class Diagram
+![Class Diagram Picture](images/class%20diagram.png)
