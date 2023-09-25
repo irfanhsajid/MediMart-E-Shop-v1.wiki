@@ -2,7 +2,9 @@
 
 ## Irfanul Haque Sajid's Part
 
-### Use Case Name: Explore all categories of product
+### Product Categories:
+
+**Use Case Name**: Explore all categories of product
 
 **Actor**: User
 
@@ -21,7 +23,9 @@
 - Selected a product category and proceed to view details
 
 
-### Use Case Name: Add products to the cart
+### Add To Cart:
+
+**Use Case Name**: Add products to the cart
 
 **Actor**: User
 
