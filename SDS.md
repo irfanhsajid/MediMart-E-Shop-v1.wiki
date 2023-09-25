@@ -405,5 +405,7 @@
 ![Shadman Ahmed Abeers part](images/abeer_sqD.jpg)
 ## Diagram By Mushfiq Parvez
 ![Mushfiq Parvez's part](images/seq%20parvez.png)
+## Diagram By Mehedi Hasan
+![Mehedi Hasan's Part](images/mehedi%20seq.png)
 ## Diagram By Mila Afrin
 ![Mila Afrin's part](images/Mila.jpg)
