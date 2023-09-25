@@ -409,3 +409,5 @@
 ![Mehedi Hasan's Part](images/mehedi%20seq.png)
 ## Diagram By Mila Afrin
 ![Mila Afrin's part](images/Mila.jpg)
+
+# Class Diagram
