@@ -38,4 +38,4 @@
 #### See All Admins
 ![MediMart All Admins Page](images/UI/admin/view-admins.png)
 #### Make A New Admin
-![MediMart Make new Admin Page](images/UI/admin/make%20new%20admin.png)
+![MediMart Make new Admin Page](images/UI/admin/make-new.png)
