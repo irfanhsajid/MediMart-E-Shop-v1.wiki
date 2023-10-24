@@ -1,4 +1,20 @@
 
+## Coding Standard
+    
+- Class/Methods : Pascel Case
+
+         example : class CartItem
+
+- Function : Camel Case
+
+        example : function categoryMenu
+       
+- variable: Snake Case 
+
+        example :  $cart_items
+       
+## Documentation Tool 
+
 Name : Mintlify Doc Writer (Vscode Extension)
 ### Installation Process: 
 Go to vscode extension and search for mintlify and click install : 
