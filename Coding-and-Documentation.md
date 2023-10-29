@@ -3,7 +3,7 @@
     
 - Class/Methods : Pascel Case
 
-         example : class CartItem
+         example : class CartInfo
 
 - Function : Camel Case
 
